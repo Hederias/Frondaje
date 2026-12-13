@@ -36,9 +36,12 @@ img {
 }
 
 .pre-box {
-  color: lightgreen;
-  margin: 0;
+  color: ivory;
+  margin: 0px -10px 0px 0px;
   font-size: 13px;
+  background-color: #77B06D;
+  border-radius: 5px;
+  padding: 5px 10px 5px 10px;
 }
 
 main {
